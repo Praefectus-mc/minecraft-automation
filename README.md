@@ -1,19 +1,27 @@
 # Minecraft Automation
 
-Configurations and practical automation examples for modded Minecraft, shared by [Praefectus](https://www.youtube.com/@Praefectus_mc).
+Configuration files and automation examples for modded Minecraft from [Praefectus](https://www.youtube.com/@Praefectus_mc).
 
-## Draconic Evolution fusion crafting
+## Logistics Networks
 
-**Configuration:** [Fusion_Crafting.lnet](Fusion_Crafting.lnet)
+[Browse all Logistics Networks configurations](logistics-networks/).
 
-A Logistics Networks configuration for connecting a fusion crafting core, injectors, energy supply, pattern provider, and ingredient buffer.
+| Configuration | File |
+| --- | --- |
+| Draconic Evolution Fusion Crafting | [Fusion_Crafting.lnet](logistics-networks/Fusion_Crafting.lnet) |
 
-### Requirements
+### Download and import
 
-- Logistics Networks (supports the LNET 2 format)
+1. Open the configuration file in the table above.
+2. Click the **Download raw file** button (down-arrow icon next to Raw).
+3. Import the downloaded .lnet file into Logistics Networks.
+
+### Fusion crafting requirements
+
+- Logistics Networks with LNET 2 format support
 - Draconic Evolution
-- A compatible pattern provider and the supporting network layout
+- A compatible pattern provider and supporting network layout
 
-Download the raw configuration and import it using your compatible Logistics Networks version. Match the named network nodes and connections to your build before running the automation. Confirm compatibility with your modpack, since exact mod versions and the physical layout are not documented here yet.
+Match the named nodes and connections to your build before running the automation. Check compatibility with your modpack; exact mod versions and the physical layout are not yet documented.
 
-Use GitHub Issues for configuration questions or reproducible problems.
+Use [GitHub Issues](https://github.com/Praefectus-mc/minecraft-automation/issues) for questions or reproducible problems.
