@@ -1,0 +1,40 @@
+lnet 2
+network: Fusion Crafting
+
+[Injector]
+Channel 1 "Core": receive everything, side up, off
+Channel 2 "Injectors": receive everything, all sides
+Channel 3 "Output": receive everything, side up, off
+
+[Chunk Loader]
+Channel 1 "Core": receive max energy, side up, off
+Channel 2 "Injectors": receive max energy, side up
+Channel 3 "Output": receive everything, side up, off
+
+[Energy]
+upgrades: logisticsnetworks:netherite_upgrade
+Channel 1 "Core": receive everything, side up, off
+Channel 2 "Injectors": send max energy, all sides, equal distribution
+Channel 3 "Output": receive everything, side up, off
+
+[Core]
+upgrades: logisticsnetworks:diamond_upgrade
+Channel 1 "Core": receive everything, side up, priority 20
+  allow: draconicevolution:large_chaos_frag (fill to 1, slots 0)
+  allow: any (slots 0)
+Channel 2 "Injectors": receive everything, side up, off
+Channel 3 "Output": send everything, side up, every 10 ticks
+
+[Pattern Provider]
+Channel 1 "Core": receive everything, side up, off
+Channel 2 "Injectors": receive everything, side up, off
+Channel 3 "Output": receive everything, side up
+
+[Ingredient Buffer]
+upgrades: logisticsnetworks:diamond_upgrade
+Channel 1 "Core": send max items, all sides, every 5 ticks, priority 10
+  allow: any (slots 0)
+Channel 2 "Injectors": send max items, all sides, every 5 ticks, equal distribution
+  allow: draconicevolution:large_chaos_frag (slots 0)
+  block: any (slots 0)
+Channel 3 "Output": receive everything, side up, off
